@@ -263,7 +263,36 @@ Java is static & strongly type language.
 ## Data Types
 - Primitive Datatype: Single Valued and do not have any special capabilities.
 ![img.png](img.png)
-- Non Primitive Datatype: Store the add
+- Non Primitive Datatype: Store the address of variable value.
+- e.g String, 
+
+## Non Primitive Data Types
+### String
+- Array of character
+- Diff btw array of char and string is that string is designed to hold a sequence of char as a single variable whereas char array is the collection of seperate char-type entity
+- Unlike C/C++, Java String are not terminated with NULL character.
+- e.g String s = "COEP", String s = new STRING("COEP");
+
+### Array
+- Array is a group of likely-typed variable that are refered to by the same naem.
+- All array are dynamically allocated
+- We can use different function on it
+
+## Types of Variable
+### Local Variable
+- Defined within a block or method or constructor is called a local variable.
+- The local variable is created at the time of the decleration and destroyed after exiting from the block
+or when the call return from the fucntion.
+- We can only access the variable within the block.
+- Initalizing the variable is mandatory before using it in defined scope;
+  - You can initialize it anywhere btw the first use and declearation. That's now the problem the only problem is that it should be initalized before it is being used.
+
+### Instance Variable
+- Instance variable are non-static variable and are declared in class outside of any method, constructor, or block
+- Variable are created when the object is created the variable is destroyed when the block is destroyed.
+- Initialization is not mandatory.
+- If not initialize default value is assigned automatically.
+- 
 
 
 
